@@ -10,7 +10,6 @@
 <p align="center">
   <a href="https://github.com/KalyanM45/AI-Project-Gallery/stargazers"><img src="https://img.shields.io/github/stars/KalyanM45/AI-Project-Gallery?style=flat&color=yellow" alt="Stars"></a>
   <a href="https://github.com/KalyanM45"><img src="https://img.shields.io/github/followers/KalyanM45?style=flat&label=Follow" alt="Follow"></a>
-  <a href="https://github.com/KalyanM45/AI-Project-Gallery/commits"><img src="https://img.shields.io/github/last-commit/KalyanM45/AI-Project-Gallery?style=flat&label=Last%20updated" alt="Last updated"></a>
 </p>
 
 <p align="center">
@@ -20,8 +19,6 @@
 </p>
 
 <a name="all-projects"></a>
-
-**✔** end-to-end project: data → model → deployed app &nbsp;·&nbsp; Click **Repo** to open a project's code.
 
 | S No | Project | Domain | Tech Stack | Repository | Live | End-to-End |
 | :--: | ------- | ------ | ---------- | :--------: | :--: | :--------: |
